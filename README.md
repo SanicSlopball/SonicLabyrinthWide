@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36358595/README.md)
-# SonicLabyrinthWide
-A PC Widescreen Static Recompilation of Sonic Labyrinth for the Sega Game Gear.
 # Sonic Labyrinth — Widescreen PC Port (Game Gear)
 
 A native Windows/Linux port of **Sonic Labyrinth** (Sega Game Gear, 1995) that plays in true **16:9 widescreen**. In levels you see a 256×144 picture instead of the Game Gear's 160×144, and the extra width shows the real level, drawn from the game's own level map. The port runs on its own Game Gear engine (Z80, video chip and sound chip) with an SDL2 frontend, and adds an in-game menu with cheats and a stage select.
